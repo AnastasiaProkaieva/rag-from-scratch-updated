@@ -37,7 +37,7 @@ model, because different models produce different vector dimensions.
 ## The notebooks
 
 | Notebook | Techniques | Runtime |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | `rag_from_scratch_1_to_4` | indexing, embeddings, retrieval, generation | ~20s |
 | `rag_from_scratch_5_to_9` | Multi-Query, RAG-Fusion, decomposition, step-back, HyDE | ~2m10s |
 | `rag_from_scratch_10_and_11` | logical + semantic routing, query construction |  ~40s |
