@@ -1,4 +1,4 @@
-# Build Your RAG — Hands-On (2026 rebuild)
+# Build Your RAG - Hands-On (2026 rebuild)
 
 The [LangChain *RAG from Scratch* notebooks](https://github.com/langchain-ai/rag-from-scratch), rebuilt to run with **no OpenAI key and no
 Cohere key**, on local models by default. Companion to the *Build Your RAG* deck.
@@ -36,13 +36,13 @@ model, because different models produce different vector dimensions.
 
 ## The notebooks
 
-| Notebook | Techniques | Deck section | Runtime |
+| Notebook | Techniques | Runtime |
 | --- | --- | --- | --- |
-| `rag_from_scratch_1_to_4` | indexing, embeddings, retrieval, generation | Stage 1-3 | ~20s |
-| `rag_from_scratch_5_to_9` | Multi-Query, RAG-Fusion, decomposition, step-back, HyDE | Query Transformation | ~2m10s |
-| `rag_from_scratch_10_and_11` | logical + semantic routing, query construction | Query Routing / Construction | ~40s |
-| `rag_from_scratch_12_to_14` | multi-representation indexing (RAPTOR + ColBERT as reference) | Multi-Vector / ColBERT | ~1m30s |
-| `rag_from_scratch_15_to_18` | cross-encoder reranking (CRAG + Self-RAG as reference) | Reranking / Self-RAG | ~20s |
+| `rag_from_scratch_1_to_4` | indexing, embeddings, retrieval, generation | ~20s |
+| `rag_from_scratch_5_to_9` | Multi-Query, RAG-Fusion, decomposition, step-back, HyDE | ~2m10s |
+| `rag_from_scratch_10_and_11` | logical + semantic routing, query construction |  ~40s |
+| `rag_from_scratch_12_to_14` | multi-representation indexing (RAPTOR + ColBERT as reference) | ~1m30s |
+| `rag_from_scratch_15_to_18` | cross-encoder reranking (CRAG + Self-RAG as reference) | ~20s |
 
 Measured on an M4 Max with `qwen3:8b`, index already built. The slowest single cells are
 step-back (~32s) and document summarisation (~81s) — worth a talking point rather than
