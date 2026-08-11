@@ -1,0 +1,39 @@
+# Build Your RAG — hands-on environment
+# Python 3.12 (chromadb / sentence-transformers have no 3.14 wheels yet)
+
+# --- Core framework (open source, no API key, runs locally) ---
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# --- Vector store (local, on-disk) ---
+langchain-chroma
+chromadb
+
+# --- Provider: ollama (default, fully local/offline) ---
+langchain-ollama
+
+# --- Embeddings + reranking (local sentence-transformers models) ---
+langchain-huggingface
+sentence-transformers
+
+# --- Provider: gemini (free tier via Google AI Studio) ---
+langchain-google-genai
+
+# --- Provider: vertex (paid, GCP project + billing) ---
+langchain-google-vertexai
+
+# --- Optional tracing (LangSmith free Developer tier) ---
+langsmith
+
+# --- Corpus loading + tokenisation ---
+beautifulsoup4
+tiktoken
+
+# --- Notebook runtime ---
+jupyter
+ipykernel
+python-dotenv
+numpy
+pydantic
