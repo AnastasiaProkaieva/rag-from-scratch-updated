@@ -1,9 +1,8 @@
 # Build Your RAG — Hands-On (2026 rebuild)
 
-The LangChain *RAG from Scratch* notebooks, rebuilt to run with **no OpenAI key and no
+The [LangChain *RAG from Scratch* notebooks](https://github.com/langchain-ai/rag-from-scratch), rebuilt to run with **no OpenAI key and no
 Cohere key**, on local models by default. Companion to the *Build Your RAG* deck.
 
-The original notebooks are kept unchanged in `../handson-rag/` for reference.
 
 ## Quickstart
 
